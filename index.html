@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Under Construction</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101827, #243b55);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            padding: 30px;
+            max-width: 600px;
+        }
+
+        .icon {
+            font-size: 85px;
+            display: inline-block;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin: 25px 0 15px;
+            letter-spacing: 2px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 17px;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .loader {
+            width: 250px;
+            height: 6px;
+            background: #475569;
+            border-radius: 10px;
+            margin: 30px auto;
+            overflow: hidden;
+        }
+
+        .progress {
+            width: 40%;
+            height: 100%;
+            background: #38bdf8;
+            border-radius: 10px;
+            animation: loading 2s infinite ease-in-out;
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #38bdf8; }
+            to { text-shadow: 0 0 20px #38bdf8; }
+        }
+
+        @keyframes loading {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(250%); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="icon">🚧</div>
+
+        <h1>UNDER CONSTRUCTION</h1>
+
+        <p>
+            Our website will be back soon!
+        </p>
+
+        <div class="loader">
+            <div class="progress"></div>
+        </div>
+
+        <p>Thank you for your patience!</p>
+
+        <div class="footer">
+            &copy; 2026 All Rights Reserved @Sadikshya.
+        </div>
+
+    </div>
+
+</body>
+</html>
