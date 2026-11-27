@@ -757,6 +757,79 @@ main {
     }
 }
 
+/* Fix Mobile Navigation */
+
+/* Hide Menu Button on Desktop */
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 2;
+    }
+
+    .theme-toggle {
+        order: 3;
+    }
+
+    .nav-links {
+        display: none;
+        order: 4;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
 
 
+/*for dark mode toggle
+/* Dark Theme */
+
+body.dark-theme {
+    --cream: #173F40;
+    --dark: #FFF0E4;
+    --white: #245657;
+    --teal: #245657;
+    --peach: #F28E72;
+    --yellow: #FFD45E;
+
+    background-color: var(--cream);
+    color: var(--dark);
+}
+
+/* Keep text readable on colorful cards */
+body.dark-theme .about-card,
+body.dark-theme .skill-item {
+    color: #263F43;
+}
+
+body.dark-theme .about-card h3,
+body.dark-theme .about-card p,
+body.dark-theme .skill-item h3,
+body.dark-theme .skill-item p {
+    color: #263F43;
+}
+
+/* Improve contrast for highlighted text */
+body.dark-theme .section-label,
+body.dark-theme .greeting,
+body.dark-theme .project-info h2 {
+    color: var(--yellow);
+}
 
