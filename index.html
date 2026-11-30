@@ -1,116 +1,151 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Under Construction</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <meta name="description"
+          content="Personal portfolio of Sadikshya Khanal, showcasing skills, projects, and professional journey.">
 
-        body {
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #101827, #243b55);
-            color: white;
-            text-align: center;
-        }
+    <title>Sadikshya Khanal | Portfolio</title>
 
-        .container {
-            padding: 30px;
-            max-width: 600px;
-        }
-
-        .icon {
-            font-size: 85px;
-            display: inline-block;
-            animation: bounce 2s infinite ease-in-out;
-        }
-
-        h1 {
-            font-size: 38px;
-            margin: 25px 0 15px;
-            letter-spacing: 2px;
-            animation: glow 2s infinite alternate;
-        }
-
-        p {
-            font-size: 17px;
-            color: #cbd5e1;
-            line-height: 1.6;
-        }
-
-        .loader {
-            width: 250px;
-            height: 6px;
-            background: #475569;
-            border-radius: 10px;
-            margin: 30px auto;
-            overflow: hidden;
-        }
-
-        .progress {
-            width: 40%;
-            height: 100%;
-            background: #38bdf8;
-            border-radius: 10px;
-            animation: loading 2s infinite ease-in-out;
-        }
-
-        .footer {
-            margin-top: 35px;
-            font-size: 13px;
-            color: #94a3b8;
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
-        }
-
-        @keyframes glow {
-            from { text-shadow: 0 0 5px #38bdf8; }
-            to { text-shadow: 0 0 20px #38bdf8; }
-        }
-
-        @keyframes loading {
-            0% { transform: translateX(-100%); }
-            100% { transform: translateX(250%); }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <!-- Navigation Bar -->
+    <header class="site-header">
 
-        <div class="icon">🚧</div>
+        <nav class="navbar">
 
-        <h1>UNDER CONSTRUCTION</h1>
+            <!-- Website Logo -->
+            <div class="logo">
+                <a href="index1.html">Sadi<span>.</span></a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                Menu
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index1.html" class="active">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="skills.html">Skills</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">Projects</a>
+                </li>
+
+                <li>
+                    <a href="resume.html">Resume</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <!-- Theme Toggle Button -->
+            <button class="theme-toggle"
+                    aria-label="Switch color theme">
+                Theme
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="home-section">
+
+            <!-- Introduction -->
+            <div class="home-content">
+
+                <p class="greeting">Hello, I'm Sadi!</p>
+
+                <h1 class="name">
+                    Sadikshya Khanal
+                </h1>
+
+                <h2 class="tagline">
+                    Curious Developer.
+                    Creative Thinker.
+                    <span>Lifelong Learner.</span>
+                </h2>
+
+                <p class="introduction">
+                    I am a student passionate about technology,
+                    creativity and exploring new possibilities.
+                    I am currently pursuing my studies in information
+                    technology and actively seeking opportunities to
+                    apply my skills and knowledge in real-world
+                    projects. My goal is to contribute to innovative
+                    solutions that make a positive impact on society.
+                </p>
+
+                <!-- Home Page Buttons -->
+                <div class="home-buttons">
+
+                    <a href="projects.html" class="btn">
+                        View My  Projects
+                    </a>
+
+                    <a href="contact.html" class="btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Profile Image -->
+            <div class="home-image">
+
+                <img src="images/profile.jpg"
+                     alt="Portrait of Sadikshya Khanal">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
 
         <p>
-            Our website will be back soon!
+            &copy; 2026 Sadikshya Khanal. All rights reserved.
         </p>
 
-        <div class="loader">
-            <div class="progress"></div>
-        </div>
+    </footer>
 
-        <p>Thank you for your patience!</p>
 
-        <div class="footer">
-            &copy; 2026 All Rights Reserved @Sadikshya.
-        </div>
-
-    </div>
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
+
 </html>
