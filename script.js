@@ -16,14 +16,45 @@ menuToggle.addEventListener("click", function () {
 });
 
 // for theme toggle
+// Theme Toggle
+
 const themeToggle = document.querySelector(".theme-toggle");
 
-themeToggle.addEventListener("click", function () { 
-    document.body.classList.toggle("dark-theme");
-    const isDarkTheme = document.body.classList.contains("dark-theme");
-    themeToggle.textContent = isDarkTheme ? "Light Mode" : "Dark Mode";
-    themeToggle.setAttribute("aria-pressed", isDarkTheme);
-});
+// Check the saved theme when the page loads
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-theme");
+}
+
+if (themeToggle) {
+    // Update button text based on the current theme
+    themeToggle.textContent =
+        document.body.classList.contains("dark-theme")
+        ? "Light Mode"
+        : "Dark Mode";
+
+    themeToggle.setAttribute(
+        "aria-pressed",
+        document.body.classList.contains("dark-theme")
+    );
+
+    themeToggle.addEventListener("click", function () {
+
+        document.body.classList.toggle("dark-theme");
+
+        const isDarkTheme =
+            document.body.classList.contains("dark-theme");
+
+        // Save the selected theme
+        localStorage.setItem("theme", isDarkTheme ? "dark" : "light");
+
+        themeToggle.textContent =
+            isDarkTheme ? "Light Mode" : "Dark Mode";
+
+        themeToggle.setAttribute("aria-pressed", isDarkTheme);
+    });
+}
 
 // Contact Form Validation
 
